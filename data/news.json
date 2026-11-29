@@ -1,7 +1,19 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1795919594357,
+  "generatedAt": 1795949652148,
   "articles": [
+    {
+      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1795948680000
+    },
+    {
+      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1795938900000
+    },
     {
       "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
       "source": "CoinDesk",
@@ -25,6 +37,12 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
       "pubDate": 1795881714000
+    },
+    {
+      "title": "Inside Bhutan’s Bitcoin Strategy w/ 3iQ’s Tommaso Mancuso",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/inside-bhutans-bitcoin-strategy-w-3iqs-tommaso-mancuso",
+      "pubDate": 1795878012000
     },
     {
       "title": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
@@ -343,24 +361,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know",
       "pubDate": 1795753787000
-    },
-    {
-      "title": "AI is driving a flood of crypto bug reports. Now it’s helping sort them",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/ai-driving-flood-of-crypto-bug-reports-now-helping-sort-them?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1795744058000
-    },
-    {
-      "title": "Privacy coins face diverging fortunes as KuCoin moves to drop Monero",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/privacy-coins-kucoin-drop-monero-grayscale-zcash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1795739739000
-    },
-    {
-      "title": "Vibecoded GTA 6 PC Ports Are Now Rendering In-Game Graphics Despite Take-Two Crackdown",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/384061/vibecoded-gta-6-pc-ports-are-now-rendering-in-game-graphics-despite-take-two-crackdown",
-      "pubDate": 1795730462000
     }
   ]
 }
