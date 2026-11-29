@@ -1,7 +1,49 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1795949652148,
+  "generatedAt": 1795979206036,
   "articles": [
+    {
+      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "pubDate": 1795976825000
+    },
+    {
+      "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+      "pubDate": 1795971662000
+    },
+    {
+      "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+      "pubDate": 1795968062000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1795958520000
+    },
+    {
+      "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1795958280000
+    },
+    {
+      "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+      "pubDate": 1795956237000
+    },
+    {
+      "title": "AI agents can already move money — who is accountable when they get it wrong?",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1795951800000
+    },
     {
       "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
       "source": "Cointelegraph",
@@ -55,12 +97,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
       "pubDate": 1795874400000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1795874100000
     },
     {
       "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
@@ -325,42 +361,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/11/27/monero-suffers-biggest-single-day-slide-in-over-5-months-here-s-why",
       "pubDate": 1795764781000
-    },
-    {
-      "title": "New York AG secures $1.37B court judgment against NovaTech founders",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/new-york-ag-137b-court-judgment-novatech?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1795763984000
-    },
-    {
-      "title": "Japan’s crypto security group taps SEAL to speed up hack response",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/japans-crypto-security-group-taps-seal-to-speed-up-hack-response?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1795756956000
-    },
-    {
-      "title": "Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins",
-      "pubDate": 1795755992000
-    },
-    {
-      "title": "Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1795754856000
-    },
-    {
-      "title": "Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
-      "pubDate": 1795754747000
-    },
-    {
-      "title": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know",
-      "pubDate": 1795753787000
     }
   ]
 }
