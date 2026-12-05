@@ -1,7 +1,43 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1796429175488,
+  "generatedAt": 1796455826643,
   "articles": [
+    {
+      "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
+      "pubDate": 1796437800000
+    },
+    {
+      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+      "pubDate": 1796436669000
+    },
+    {
+      "title": "Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
+      "pubDate": 1796436000000
+    },
+    {
+      "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
+      "pubDate": 1796435400000
+    },
+    {
+      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+      "pubDate": 1796434383000
+    },
+    {
+      "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
+      "pubDate": 1796434191000
+    },
     {
       "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
       "source": "CoinDesk",
@@ -147,22 +183,10 @@
       "pubDate": 1796405763000
     },
     {
-      "title": "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/open-source-bitcoin-mining-lab-nairobi",
-      "pubDate": 1796405400000
-    },
-    {
       "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1796404737000
-    },
-    {
-      "title": "Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/markets/crypto-stocks-strategy-strive-slide",
-      "pubDate": 1796404716000
     },
     {
       "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
@@ -189,12 +213,6 @@
       "pubDate": 1796402407000
     },
     {
-      "title": "Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/espresso-systems-quantum-safe-bitcoin-pqsb",
-      "pubDate": 1796400300000
-    },
-    {
       "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -205,12 +223,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
       "pubDate": 1796399142000
-    },
-    {
-      "title": "Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/politics/trump-signs-law-bitcoin-grid-costs",
-      "pubDate": 1796398500000
     },
     {
       "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
@@ -345,22 +357,10 @@
       "pubDate": 1796364343000
     },
     {
-      "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
-      "pubDate": 1796360035000
-    },
-    {
       "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1796359979000
-    },
-    {
-      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-      "pubDate": 1796357782000
     }
   ]
 }
