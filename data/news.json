@@ -1,7 +1,25 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1796488274008,
+  "generatedAt": 1796510796513,
   "articles": [
+    {
+      "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+      "pubDate": 1796500102000
+    },
+    {
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "pubDate": 1796493360000
+    },
+    {
+      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+      "pubDate": 1796490062000
+    },
     {
       "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
       "source": "CoinDesk",
@@ -219,12 +237,6 @@
       "pubDate": 1796408147000
     },
     {
-      "title": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000",
-      "pubDate": 1796408001000
-    },
-    {
       "title": "CFTC sets out public-interest test for prediction markets",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -349,18 +361,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
       "pubDate": 1796382012000
-    },
-    {
-      "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796381661000
-    },
-    {
-      "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
-      "pubDate": 1796381101000
     }
   ]
 }
