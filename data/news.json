@@ -1,7 +1,67 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1796455826643,
+  "generatedAt": 1796488274008,
   "articles": [
+    {
+      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+      "pubDate": 1796487048000
+    },
+    {
+      "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+      "pubDate": 1796486462000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1796481060000
+    },
+    {
+      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+      "pubDate": 1796480931000
+    },
+    {
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1796480580000
+    },
+    {
+      "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+      "pubDate": 1796479264000
+    },
+    {
+      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+      "pubDate": 1796475600000
+    },
+    {
+      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1796466180000
+    },
+    {
+      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
+      "pubDate": 1796461200000
+    },
+    {
+      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1796456760000
+    },
     {
       "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
       "source": "Bitcoin Magazine",
@@ -61,12 +121,6 @@
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1796424366000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796423314000
     },
     {
       "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
@@ -307,60 +361,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
       "pubDate": 1796381101000
-    },
-    {
-      "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
-      "pubDate": 1796380575000
-    },
-    {
-      "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
-      "pubDate": 1796380030000
-    },
-    {
-      "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
-      "pubDate": 1796377281000
-    },
-    {
-      "title": "Hardware wallet implants may share a source, Mark Karpelès says",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796377224000
-    },
-    {
-      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796370752000
-    },
-    {
-      "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796368675000
-    },
-    {
-      "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
-      "pubDate": 1796366887000
-    },
-    {
-      "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
-      "pubDate": 1796364343000
-    },
-    {
-      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796359979000
     }
   ]
 }
