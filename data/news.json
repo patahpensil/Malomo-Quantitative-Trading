@@ -1,7 +1,25 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1796528890145,
+  "generatedAt": 1796562673158,
   "articles": [
+    {
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+      "pubDate": 1796557078000
+    },
+    {
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1796553600000
+    },
+    {
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1796542800000
+    },
     {
       "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
       "source": "Bitcoin Magazine",
@@ -343,24 +361,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
       "pubDate": 1796385307000
-    },
-    {
-      "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
-      "pubDate": 1796383246000
-    },
-    {
-      "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
-      "pubDate": 1796382070000
-    },
-    {
-      "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-      "pubDate": 1796382012000
     }
   ]
 }
