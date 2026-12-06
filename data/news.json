@@ -1,7 +1,67 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1796562673158,
+  "generatedAt": 1796592442379,
   "articles": [
+    {
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+      "pubDate": 1796585400000
+    },
+    {
+      "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
+      "pubDate": 1796580000000
+    },
+    {
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+      "pubDate": 1796574683000
+    },
+    {
+      "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
+      "pubDate": 1796573383000
+    },
+    {
+      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+      "pubDate": 1796572863000
+    },
+    {
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "pubDate": 1796570300000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1796566800000
+    },
+    {
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1796566080000
+    },
+    {
+      "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+      "pubDate": 1796565662000
+    },
+    {
+      "title": "France’s DeFi liability proposal could leave platforms paying",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1796565600000
+    },
     {
       "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
       "source": "Decrypt",
@@ -27,7 +87,7 @@
       "pubDate": 1796500102000
     },
     {
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
       "pubDate": 1796493360000
@@ -49,12 +109,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
       "pubDate": 1796486462000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796481060000
     },
     {
       "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
@@ -225,12 +279,6 @@
       "pubDate": 1796414766000
     },
     {
-      "title": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000",
-      "pubDate": 1796414175000
-    },
-    {
       "title": "Token Terminal to acquire Artemis’ crypto data business",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -241,12 +289,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
       "pubDate": 1796409899000
-    },
-    {
-      "title": "Cryptographer Adam Back Speaks on Bitcoin’s Post-Quantum Plan",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/cryptographer-adam-back-speaks-on-bitcoins-post-quantum-plan",
-      "pubDate": 1796408528000
     },
     {
       "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
@@ -319,48 +361,6 @@
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1796392140000
-    },
-    {
-      "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
-      "pubDate": 1796391152000
-    },
-    {
-      "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
-      "pubDate": 1796390267000
-    },
-    {
-      "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796389260000
-    },
-    {
-      "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796387920000
-    },
-    {
-      "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
-      "pubDate": 1796387255000
-    },
-    {
-      "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
-      "pubDate": 1796386646000
-    },
-    {
-      "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
-      "pubDate": 1796385307000
     }
   ]
 }
