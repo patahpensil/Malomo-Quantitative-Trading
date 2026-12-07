@@ -1,7 +1,127 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1796611731896,
+  "generatedAt": 1796648589591,
   "articles": [
+    {
+      "title": "Coinbase to move European cash accounts to Luxembourg, uniting fiat and crypto arms",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/07/coinbase-to-move-european-cash-accounts-to-luxembourg-uniting-fiat-and-crypto-arms",
+      "pubDate": 1796647381000
+    },
+    {
+      "title": "Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level",
+      "pubDate": 1796646424000
+    },
+    {
+      "title": "Tesla ends SpaceX merger talks after failing to agree on valuation; Hyperliquid TSLA perp drops 9%",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/07/tesla-ends-spacex-merger-talks-after-failing-to-agree-on-valuation-hyperliquid-tsla-perp-drops-9",
+      "pubDate": 1796644836000
+    },
+    {
+      "title": "Live updates: Modest bounce for bitcoin as markets brace for Fed rate hike",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+      "pubDate": 1796644180000
+    },
+    {
+      "title": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+      "pubDate": 1796643710000
+    },
+    {
+      "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+      "pubDate": 1796643649000
+    },
+    {
+      "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1796643508000
+    },
+    {
+      "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
+      "pubDate": 1796642915000
+    },
+    {
+      "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
+      "pubDate": 1796640003000
+    },
+    {
+      "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1796639817000
+    },
+    {
+      "title": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears",
+      "pubDate": 1796638160000
+    },
+    {
+      "title": "UK targets near-final tokenized securities framework by mid-2028",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1796638110000
+    },
+    {
+      "title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead",
+      "pubDate": 1796637195000
+    },
+    {
+      "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1796632822000
+    },
+    {
+      "title": "BN254 explained: What Ethereum’s warning means for crypto",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1796623211000
+    },
+    {
+      "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
+      "pubDate": 1796621236000
+    },
+    {
+      "title": "U.K.'s third-largest lender, Lloyds Bank, joins the FCA’s crypto asset register",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/07/u-k-highstreet-lender-lloyds-bank-joins-the-fca-s-crypto-asset-register",
+      "pubDate": 1796620543000
+    },
+    {
+      "title": "XRP Ledger tests quantum-safe security without restarting its network",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
+      "pubDate": 1796619728000
+    },
+    {
+      "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+      "pubDate": 1796619248000
+    },
+    {
+      "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
+      "pubDate": 1796618372000
+    },
     {
       "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
       "source": "Cointelegraph",
@@ -55,6 +175,12 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
       "pubDate": 1796570300000
+    },
+    {
+      "title": "“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/we-might-see-smoke-but-we-dont-see-fire-erik-cason-on-ai-and-bitcoins-cryptography",
+      "pubDate": 1796569211000
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -195,34 +321,10 @@
       "pubDate": 1796435400000
     },
     {
-      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
-      "pubDate": 1796434383000
-    },
-    {
       "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
       "source": "Bitcoin Magazine",
       "link": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
       "pubDate": 1796434191000
-    },
-    {
-      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
-      "pubDate": 1796428774000
-    },
-    {
-      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-      "pubDate": 1796428300000
-    },
-    {
-      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
-      "pubDate": 1796425702000
     },
     {
       "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
@@ -259,108 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
       "pubDate": 1796418303000
-    },
-    {
-      "title": "Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/analyst-peter-brandt-bitcoin-breaking-50k-risks-further-downside-to-20k",
-      "pubDate": 1796417433000
-    },
-    {
-      "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796416785000
-    },
-    {
-      "title": "Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/mark-moss-all-signs-point-to-a-bottom-with-bitcoin-post-quantum-fix-underway",
-      "pubDate": 1796416042000
-    },
-    {
-      "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
-      "pubDate": 1796415760000
-    },
-    {
-      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796415303000
-    },
-    {
-      "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
-      "pubDate": 1796414766000
-    },
-    {
-      "title": "Token Terminal to acquire Artemis’ crypto data business",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796413930000
-    },
-    {
-      "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-      "pubDate": 1796409899000
-    },
-    {
-      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
-      "pubDate": 1796408147000
-    },
-    {
-      "title": "CFTC sets out public-interest test for prediction markets",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796406529000
-    },
-    {
-      "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-      "pubDate": 1796405763000
-    },
-    {
-      "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796404737000
-    },
-    {
-      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-      "pubDate": 1796404264000
-    },
-    {
-      "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796403777000
-    },
-    {
-      "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
-      "pubDate": 1796403430000
-    },
-    {
-      "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-      "pubDate": 1796402407000
-    },
-    {
-      "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
-      "pubDate": 1796399142000
     }
   ]
 }
