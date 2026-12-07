@@ -1,7 +1,25 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1796592442379,
+  "generatedAt": 1796611731896,
   "articles": [
+    {
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1796605020000
+    },
+    {
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1796600971000
+    },
+    {
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1796599098000
+    },
     {
       "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
       "source": "CoinDesk",
@@ -339,28 +357,10 @@
       "pubDate": 1796402407000
     },
     {
-      "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796400000000
-    },
-    {
       "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
       "source": "Decrypt",
       "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
       "pubDate": 1796399142000
-    },
-    {
-      "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-      "pubDate": 1796397031000
-    },
-    {
-      "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796392140000
     }
   ]
 }
