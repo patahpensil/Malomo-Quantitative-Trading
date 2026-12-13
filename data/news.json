@@ -1,7 +1,19 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797101399020,
+  "generatedAt": 1797148521395,
   "articles": [
+    {
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797145620000
+    },
+    {
+      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+      "pubDate": 1797101727000
+    },
     {
       "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
       "source": "CoinDesk",
@@ -315,12 +327,6 @@
       "pubDate": 1796967100000
     },
     {
-      "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
-      "pubDate": 1796965754000
-    },
-    {
       "title": "Anthropic warns it may be unable to stop AI from deploying itself",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -337,12 +343,6 @@
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1796950547000
-    },
-    {
-      "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796947907000
     },
     {
       "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
