@@ -1,7 +1,67 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797148521395,
+  "generatedAt": 1797205267842,
   "articles": [
+    {
+      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797203787000
+    },
+    {
+      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+      "pubDate": 1797190200000
+    },
+    {
+      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+      "pubDate": 1797184569000
+    },
+    {
+      "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+      "pubDate": 1797183131000
+    },
+    {
+      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+      "pubDate": 1797175877000
+    },
+    {
+      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+      "pubDate": 1797175782000
+    },
+    {
+      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+      "pubDate": 1797174063000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797171900000
+    },
+    {
+      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797164100000
+    },
+    {
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797156660000
+    },
     {
       "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
       "source": "Cointelegraph",
@@ -55,12 +115,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
       "pubDate": 1797082680000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797081540000
     },
     {
       "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
@@ -297,54 +351,6 @@
       "pubDate": 1796975916000
     },
     {
-      "title": "Zcash’s quantum-resistant payment upgrade goes live on official testnet",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet",
-      "pubDate": 1796971969000
-    },
-    {
-      "title": "No one is immune: New Zealand central bank pulls website offline, citing vulnerabilities",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
-      "pubDate": 1796971331000
-    },
-    {
-      "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
-      "pubDate": 1796969206000
-    },
-    {
-      "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
-      "pubDate": 1796968237000
-    },
-    {
-      "title": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/11/japan-s-sbi-faces-usd100-million-paper-loss-on-xrp-treasury-firm-evernorth",
-      "pubDate": 1796967100000
-    },
-    {
-      "title": "Anthropic warns it may be unable to stop AI from deploying itself",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796961083000
-    },
-    {
-      "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796957007000
-    },
-    {
-      "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1796950547000
-    },
-    {
       "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
       "source": "Decrypt",
       "link": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
@@ -355,12 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
       "pubDate": 1796936842000
-    },
-    {
-      "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-      "pubDate": 1796931963000
     }
   ]
 }
