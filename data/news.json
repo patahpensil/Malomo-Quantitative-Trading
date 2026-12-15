@@ -1,18 +1,270 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797256100895,
+  "generatedAt": 1797333526451,
   "articles": [
     {
-      "title": "Strategy (MSTR) Buys 500 Bitcoin at $47,590, Spends $307M on STRC Buybacks",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/strategy-mstr-buys-500-bitcoin-at-47590",
-      "pubDate": 1797255081000
+      "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
+      "pubDate": 1797333067000
     },
     {
-      "title": "Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks",
+      "title": "EU regulator urges crypto users to avoid unauthorized providers",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797332275000
+    },
+    {
+      "title": "Live news: bitcoin rebounds to $45,000 as dollar eyes eighth weekly gain",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+      "pubDate": 1797331609000
+    },
+    {
+      "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
+      "pubDate": 1797331227000
+    },
+    {
+      "title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows",
+      "pubDate": 1797330104000
+    },
+    {
+      "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797328107000
+    },
+    {
+      "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
+      "pubDate": 1797321196000
+    },
+    {
+      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797320953000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797313408000
+    },
+    {
+      "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797313091000
+    },
+    {
+      "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
+      "pubDate": 1797309763000
+    },
+    {
+      "title": "US states sue to block CFTC’s new prediction market rule",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797298987000
+    },
+    {
+      "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797291542000
+    },
+    {
+      "title": "Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows",
       "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-back-below-47000",
-      "pubDate": 1797254932000
+      "link": "https://bitcoinmagazine.com/news/strategy-mstr-and-strive-asst-sink",
+      "pubDate": 1797290527000
+    },
+    {
+      "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
+      "pubDate": 1797289996000
+    },
+    {
+      "title": "Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000",
+      "pubDate": 1797289824000
+    },
+    {
+      "title": "Dr. Komal Sri-Kumar: Fed “Pretending” Inflation is Fixed, Sees Large Correction for AI Stocks",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/dr-komal-sri-kumar-fed-pretending-inflation-is-fixed-sees-large-correction-for-ai-stocks",
+      "pubDate": 1797289212000
+    },
+    {
+      "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
+      "pubDate": 1797287763000
+    },
+    {
+      "title": "Bloomberg Analyst Who Called Bitcoin’s 50% Crash: The Stock Market is Next",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/bloomberg-analyst-who-called-bitcoins-50-crash-the-stock-market-is-next",
+      "pubDate": 1797287401000
+    },
+    {
+      "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797287365000
+    },
+    {
+      "title": "Sen. Lummis Warns Bitcoiners the Government Is ‘Going to Be Up to No Good’",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/sen-lummis-warns-bitcoiners-the-government",
+      "pubDate": 1797286500000
+    },
+    {
+      "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+      "pubDate": 1797286184000
+    },
+    {
+      "title": "US regulator kicks off stablecoin licensing under new federal rules",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797285101000
+    },
+    {
+      "title": "Bitcoin: Crashing Upward",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/bitcoin-crashing-upward",
+      "pubDate": 1797283802000
+    },
+    {
+      "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797283626000
+    },
+    {
+      "title": "Peter Schiff Debates Bitcoin’s Post-Quantum Future",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/peter-schiff-debates-bitcoins-post-quantum-future",
+      "pubDate": 1797281438000
+    },
+    {
+      "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
+      "pubDate": 1797280562000
+    },
+    {
+      "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797278937000
+    },
+    {
+      "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
+      "pubDate": 1797276964000
+    },
+    {
+      "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
+      "pubDate": 1797275381000
+    },
+    {
+      "title": "Trump Media (DJT) Shareholders Approve Fusion Merger With TAE: Report",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/trump-media-djt-shareholders-approve",
+      "pubDate": 1797273000000
+    },
+    {
+      "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797272299000
+    },
+    {
+      "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+      "pubDate": 1797271200000
+    },
+    {
+      "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
+      "pubDate": 1797270363000
+    },
+    {
+      "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797269262000
+    },
+    {
+      "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
+      "pubDate": 1797268878000
+    },
+    {
+      "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
+      "pubDate": 1797268014000
+    },
+    {
+      "title": "The Global Issue:",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/print/the-global-issue",
+      "pubDate": 1797267380000
+    },
+    {
+      "title": "Bitget Unveils Post-Quantum Roadmap to Move Cold-Storage Bitcoin by Year-End",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/bitget-unveils-post-quantum-roadmap",
+      "pubDate": 1797267300000
+    },
+    {
+      "title": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
+      "pubDate": 1797266707000
+    },
+    {
+      "title": "In the age of AI, cryptography cannot stand still",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
+      "pubDate": 1797265988000
+    },
+    {
+      "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets",
+      "pubDate": 1797265392000
+    },
+    {
+      "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
+      "pubDate": 1797260986000
+    },
+    {
+      "title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
+      "pubDate": 1797256800000
     },
     {
       "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
@@ -99,7 +351,7 @@
       "pubDate": 1797243362000
     },
     {
-      "title": "Live updates: Bitcoin back on defense after snapping 9-week losing streak",
+      "title": "Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
       "pubDate": 1797242944000
@@ -109,258 +361,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
       "pubDate": 1797239698000
-    },
-    {
-      "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797236039000
-    },
-    {
-      "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
-      "pubDate": 1797234855000
-    },
-    {
-      "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797233762000
-    },
-    {
-      "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
-      "pubDate": 1797229794000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797227677000
-    },
-    {
-      "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
-      "pubDate": 1797225373000
-    },
-    {
-      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797215113000
-    },
-    {
-      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797206563000
-    },
-    {
-      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797203787000
-    },
-    {
-      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
-      "pubDate": 1797190200000
-    },
-    {
-      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-      "pubDate": 1797184569000
-    },
-    {
-      "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
-      "pubDate": 1797183131000
-    },
-    {
-      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
-      "pubDate": 1797175877000
-    },
-    {
-      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-      "pubDate": 1797175782000
-    },
-    {
-      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-      "pubDate": 1797174063000
-    },
-    {
-      "title": "Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good”",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/cynthia-lummis-parting-warning-to-bitcoiners-the-governments-going-to-be-up-to-no-good",
-      "pubDate": 1797174004000
-    },
-    {
-      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797164100000
-    },
-    {
-      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797156660000
-    },
-    {
-      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797145620000
-    },
-    {
-      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-      "pubDate": 1797101727000
-    },
-    {
-      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
-      "pubDate": 1797097428000
-    },
-    {
-      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
-      "pubDate": 1797095799000
-    },
-    {
-      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
-      "pubDate": 1797094548000
-    },
-    {
-      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
-      "pubDate": 1797087663000
-    },
-    {
-      "title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
-      "pubDate": 1797087616000
-    },
-    {
-      "title": "A 'Darwinian market' is coming, and Fed is the reason",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
-      "pubDate": 1797087600000
-    },
-    {
-      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-      "pubDate": 1797082680000
-    },
-    {
-      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797076920000
-    },
-    {
-      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797066780000
-    },
-    {
-      "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797057840000
-    },
-    {
-      "title": "US lawmaker moves to block CFTC’s prediction market framework",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797025945000
-    },
-    {
-      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797024758000
-    },
-    {
-      "title": "Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/keith-mccullough-the-mother-of-all-bubbles-meets-a-fed-policy-mistake",
-      "pubDate": 1797023978000
-    },
-    {
-      "title": "Ledger finds 7 more apps affected by private key vulnerability",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797019179000
-    },
-    {
-      "title": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto",
-      "pubDate": 1797014420000
-    },
-    {
-      "title": "Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/bitcoins-quantum-fix-could-be-coded-in-weeks-consensus-will-take-longer",
-      "pubDate": 1797010221000
-    },
-    {
-      "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
-      "pubDate": 1797009300000
-    },
-    {
-      "title": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
-      "pubDate": 1797005700000
-    },
-    {
-      "title": "Lawmakers Push $2 Billion for NSA After Classified Briefings on AI and Encryption",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/lawmakers-push-2-billion-for-nsa",
-      "pubDate": 1797003000000
-    },
-    {
-      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-      "pubDate": 1797001417000
-    },
-    {
-      "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
-      "pubDate": 1796997750000
-    },
-    {
-      "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
-      "pubDate": 1796996024000
     }
   ]
 }
