@@ -1,7 +1,127 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797503113914,
+  "generatedAt": 1797526283569,
   "articles": [
+    {
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "pubDate": 1797524818000
+    },
+    {
+      "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+      "pubDate": 1797523898000
+    },
+    {
+      "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+      "pubDate": 1797523757000
+    },
+    {
+      "title": "US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/us-jobless-claims-fall-to-181000",
+      "pubDate": 1797522300000
+    },
+    {
+      "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+      "pubDate": 1797521254000
+    },
+    {
+      "title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
+      "pubDate": 1797519480000
+    },
+    {
+      "title": "Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/brazil-senate-passes-bill-to-ring-fence",
+      "pubDate": 1797517500000
+    },
+    {
+      "title": "Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
+      "pubDate": 1797516050000
+    },
+    {
+      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797516000000
+    },
+    {
+      "title": "CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin",
+      "pubDate": 1797515620000
+    },
+    {
+      "title": "Onramp Says Bitcoin’s 68% Drop Came From Weak Support Around It, Not Bitcoin Itself",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/onramp-says-bitcoins-68-drop",
+      "pubDate": 1797514200000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797513638000
+    },
+    {
+      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797513197000
+    },
+    {
+      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+      "pubDate": 1797512400000
+    },
+    {
+      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797512400000
+    },
+    {
+      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797510646000
+    },
+    {
+      "title": "Bitcoin's scariest signal is here and it has a bullish history",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+      "pubDate": 1797510137000
+    },
+    {
+      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797507551000
+    },
+    {
+      "title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+      "pubDate": 1797505575000
+    },
+    {
+      "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797504714000
+    },
     {
       "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
       "source": "CoinDesk",
@@ -19,12 +139,6 @@
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1797495455000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797487200000
     },
     {
       "title": "Major privacy coin debuts quantum defenses on its mainnet",
@@ -111,12 +225,6 @@
       "pubDate": 1797451837000
     },
     {
-      "title": "Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/justice-department-emergency-alert-system",
-      "pubDate": 1797451416000
-    },
-    {
       "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
       "source": "Decrypt",
       "link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
@@ -165,22 +273,10 @@
       "pubDate": 1797443614000
     },
     {
-      "title": "Why Bitcoin is The Cybersecurity Highground",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/why-bitcoin-is-the-cybersecurity-highground",
-      "pubDate": 1797442218000
-    },
-    {
       "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
       "source": "Decrypt",
       "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
       "pubDate": 1797441302000
-    },
-    {
-      "title": "AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
-      "pubDate": 1797439494000
     },
     {
       "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
@@ -205,24 +301,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
       "pubDate": 1797436800000
-    },
-    {
-      "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking",
-      "pubDate": 1797433080000
-    },
-    {
-      "title": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029",
-      "pubDate": 1797430561000
-    },
-    {
-      "title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000",
-      "pubDate": 1797430038000
     },
     {
       "title": "Bitcoin's obituaries are back, and that's a good thing",
@@ -255,72 +333,6 @@
       "pubDate": 1797426062000
     },
     {
-      "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
-      "pubDate": 1797426000000
-    },
-    {
-      "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-      "pubDate": 1797423704000
-    },
-    {
-      "title": "Live updates: Bitcoin recovers from worst levels as stocks post big gains",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
-      "pubDate": 1797422463000
-    },
-    {
-      "title": "China's 10-year yield hits record low, and Bank of America flags recession risk",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk",
-      "pubDate": 1797419111000
-    },
-    {
-      "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide",
-      "pubDate": 1797417946000
-    },
-    {
-      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797416767000
-    },
-    {
-      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797415534000
-    },
-    {
-      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797410589000
-    },
-    {
-      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797408449000
-    },
-    {
-      "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797395520000
-    },
-    {
-      "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797391785000
-    },
-    {
       "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
       "source": "Decrypt",
       "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
@@ -349,18 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
       "pubDate": 1797360363000
-    },
-    {
-      "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
-      "pubDate": 1797358563000
-    },
-    {
-      "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
-      "pubDate": 1797355767000
     }
   ]
 }
