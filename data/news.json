@@ -1,7 +1,97 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797526283569,
+  "generatedAt": 1797541495110,
   "articles": [
+    {
+      "title": "Japan’s megabanks near stablecoin trading approval: Report",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797540943000
+    },
+    {
+      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+      "pubDate": 1797540273000
+    },
+    {
+      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+      "pubDate": 1797537941000
+    },
+    {
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797537906000
+    },
+    {
+      "title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
+      "pubDate": 1797535148000
+    },
+    {
+      "title": "Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block",
+      "pubDate": 1797534548000
+    },
+    {
+      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+      "pubDate": 1797533163000
+    },
+    {
+      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797533133000
+    },
+    {
+      "title": "Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva",
+      "pubDate": 1797532529000
+    },
+    {
+      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+      "pubDate": 1797530518000
+    },
+    {
+      "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+      "pubDate": 1797530400000
+    },
+    {
+      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797528938000
+    },
+    {
+      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797527526000
+    },
+    {
+      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+      "pubDate": 1797527165000
+    },
+    {
+      "title": "European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england",
+      "pubDate": 1797526500000
+    },
     {
       "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
       "source": "Decrypt",
@@ -111,7 +201,7 @@
       "pubDate": 1797507551000
     },
     {
-      "title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
+      "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
       "pubDate": 1797505575000
@@ -177,12 +267,6 @@
       "pubDate": 1797457486000
     },
     {
-      "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
-      "pubDate": 1797456612000
-    },
-    {
       "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -193,12 +277,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
       "pubDate": 1797455638000
-    },
-    {
-      "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
-      "pubDate": 1797454820000
     },
     {
       "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
@@ -213,18 +291,6 @@
       "pubDate": 1797452456000
     },
     {
-      "title": "Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
-      "pubDate": 1797452135000
-    },
-    {
-      "title": "Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event",
-      "pubDate": 1797451837000
-    },
-    {
       "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
       "source": "Decrypt",
       "link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
@@ -235,12 +301,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
       "pubDate": 1797448632000
-    },
-    {
-      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797447251000
     },
     {
       "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
@@ -261,12 +321,6 @@
       "pubDate": 1797445169000
     },
     {
-      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797445045000
-    },
-    {
       "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
@@ -277,12 +331,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
       "pubDate": 1797441302000
-    },
-    {
-      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797438255000
     },
     {
       "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
@@ -303,30 +351,6 @@
       "pubDate": 1797436800000
     },
     {
-      "title": "Bitcoin's obituaries are back, and that's a good thing",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
-      "pubDate": 1797429600000
-    },
-    {
-      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797426900000
-    },
-    {
-      "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
-      "pubDate": 1797426809000
-    },
-    {
-      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797426334000
-    },
-    {
       "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
       "source": "Decrypt",
       "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
@@ -337,30 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
       "pubDate": 1797373920000
-    },
-    {
-      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
-      "pubDate": 1797367563000
-    },
-    {
-      "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
-      "pubDate": 1797366388000
-    },
-    {
-      "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
-      "pubDate": 1797362163000
-    },
-    {
-      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-      "pubDate": 1797360363000
     }
   ]
 }
