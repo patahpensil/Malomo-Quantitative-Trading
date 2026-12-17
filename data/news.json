@@ -1,7 +1,19 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797462761882,
+  "generatedAt": 1797478091088,
   "articles": [
+    {
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797468255000
+    },
+    {
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797465263000
+    },
     {
       "title": "Here’s what happened in crypto today",
       "source": "Cointelegraph",
@@ -19,6 +31,12 @@
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1797457486000
+    },
+    {
+      "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
+      "pubDate": 1797456612000
     },
     {
       "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
@@ -285,12 +303,6 @@
       "pubDate": 1797386133000
     },
     {
-      "title": "Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/yale-cryptographer-reveals-new-method-to-make-your-bitcoin-quantum-safe",
-      "pubDate": 1797375652000
-    },
-    {
       "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
       "source": "Decrypt",
       "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
@@ -315,22 +327,10 @@
       "pubDate": 1797369548000
     },
     {
-      "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797369026000
-    },
-    {
       "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
       "source": "Decrypt",
       "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
       "pubDate": 1797367563000
-    },
-    {
-      "title": "Bank of England lays out final terms for sterling stablecoins",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797367488000
     },
     {
       "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
