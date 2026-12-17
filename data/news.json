@@ -1,7 +1,43 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797478091088,
+  "generatedAt": 1797503113914,
   "articles": [
+    {
+      "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
+      "pubDate": 1797500334000
+    },
+    {
+      "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797499562000
+    },
+    {
+      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797495455000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797487200000
+    },
+    {
+      "title": "Major privacy coin debuts quantum defenses on its mainnet",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+      "pubDate": 1797484796000
+    },
+    {
+      "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797484469000
+    },
     {
       "title": "SEC staff says certain DeFi lending activities don’t require registration",
       "source": "Cointelegraph",
@@ -13,12 +49,6 @@
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1797465263000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797459517000
     },
     {
       "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
@@ -291,40 +321,10 @@
       "pubDate": 1797391785000
     },
     {
-      "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
-      "pubDate": 1797391201000
-    },
-    {
-      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797386133000
-    },
-    {
       "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
       "source": "Decrypt",
       "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
       "pubDate": 1797373920000
-    },
-    {
-      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797372140000
-    },
-    {
-      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797371260000
-    },
-    {
-      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
-      "pubDate": 1797369548000
     },
     {
       "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
@@ -357,10 +357,10 @@
       "pubDate": 1797358563000
     },
     {
-      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-      "pubDate": 1797356628000
+      "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+      "pubDate": 1797355767000
     }
   ]
 }
