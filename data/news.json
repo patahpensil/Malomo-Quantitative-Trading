@@ -1,7 +1,61 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797541495110,
+  "generatedAt": 1797553467169,
   "articles": [
+    {
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797553082000
+    },
+    {
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "pubDate": 1797548381000
+    },
+    {
+      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+      "pubDate": 1797547273000
+    },
+    {
+      "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
+      "pubDate": 1797546434000
+    },
+    {
+      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797544948000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797544761000
+    },
+    {
+      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+      "pubDate": 1797544022000
+    },
+    {
+      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797543848000
+    },
+    {
+      "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+      "pubDate": 1797543352000
+    },
     {
       "title": "Japan’s megabanks near stablecoin trading approval: Report",
       "source": "Cointelegraph",
@@ -13,6 +67,12 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
       "pubDate": 1797540273000
+    },
+    {
+      "title": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
+      "pubDate": 1797539738000
     },
     {
       "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
@@ -147,24 +207,6 @@
       "pubDate": 1797516000000
     },
     {
-      "title": "CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin",
-      "pubDate": 1797515620000
-    },
-    {
-      "title": "Onramp Says Bitcoin’s 68% Drop Came From Weak Support Around It, Not Bitcoin Itself",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/onramp-says-bitcoins-68-drop",
-      "pubDate": 1797514200000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797513638000
-    },
-    {
       "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -261,18 +303,6 @@
       "pubDate": 1797459302000
     },
     {
-      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797457486000
-    },
-    {
-      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797455993000
-    },
-    {
       "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
@@ -283,12 +313,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
       "pubDate": 1797453363000
-    },
-    {
-      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797452456000
     },
     {
       "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
@@ -337,30 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
       "pubDate": 1797437889000
-    },
-    {
-      "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
-      "pubDate": 1797436907000
-    },
-    {
-      "title": "Crypto Long & Short:  Pre-IPO perpetuals called Anthropic’s open within 0.2%",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
-      "pubDate": 1797436800000
-    },
-    {
-      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-      "pubDate": 1797426062000
-    },
-    {
-      "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
-      "pubDate": 1797373920000
     }
   ]
 }
