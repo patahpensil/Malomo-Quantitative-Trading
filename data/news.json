@@ -1,7 +1,67 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797572923596,
+  "generatedAt": 1797596870763,
   "articles": [
+    {
+      "title": "Bitcoin’s year in summary: More pain, less gain",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+      "pubDate": 1797596560000
+    },
+    {
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797595207000
+    },
+    {
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+      "pubDate": 1797594030000
+    },
+    {
+      "title": "OKX credits regulated derivatives for its European volume surge",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797591797000
+    },
+    {
+      "title": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+      "pubDate": 1797590266000
+    },
+    {
+      "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+      "pubDate": 1797589862000
+    },
+    {
+      "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797587659000
+    },
+    {
+      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+      "pubDate": 1797580330000
+    },
+    {
+      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797578655000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797573600000
+    },
     {
       "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
       "source": "CoinDesk",
@@ -261,46 +321,16 @@
       "pubDate": 1797505575000
     },
     {
-      "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797504714000
-    },
-    {
       "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
       "pubDate": 1797500334000
     },
     {
-      "title": "Zcash activates quantum-resistant payments in latest network upgrade",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797499562000
-    },
-    {
-      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797495455000
-    },
-    {
       "title": "Major privacy coin debuts quantum defenses on its mainnet",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
       "pubDate": 1797484796000
-    },
-    {
-      "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797484469000
-    },
-    {
-      "title": "SEC staff says certain DeFi lending activities don’t require registration",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797468255000
     },
     {
       "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
@@ -331,36 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
       "pubDate": 1797448632000
-    },
-    {
-      "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
-      "pubDate": 1797447008000
-    },
-    {
-      "title": "For the first time in three years, bitcoin is falling harder than other coins",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
-      "pubDate": 1797445345000
-    },
-    {
-      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
-      "pubDate": 1797445169000
-    },
-    {
-      "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
-      "pubDate": 1797443614000
-    },
-    {
-      "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
-      "pubDate": 1797441302000
     }
   ]
 }
