@@ -1,7 +1,19 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797663126828,
+  "generatedAt": 1797685432522,
   "articles": [
+    {
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "pubDate": 1797685200000
+    },
+    {
+      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "pubDate": 1797683940000
+    },
     {
       "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
       "source": "CoinDesk",
@@ -349,18 +361,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
       "pubDate": 1797523898000
-    },
-    {
-      "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
-      "pubDate": 1797523757000
-    },
-    {
-      "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
-      "pubDate": 1797521254000
     }
   ]
 }
