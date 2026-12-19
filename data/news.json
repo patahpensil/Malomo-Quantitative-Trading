@@ -1,7 +1,25 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797630584823,
+  "generatedAt": 1797642533035,
   "articles": [
+    {
+      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+      "pubDate": 1797637348000
+    },
+    {
+      "title": "Binance restricts KuCoin transactions following EU sanctions",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797631548000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797631136000
+    },
     {
       "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
       "source": "Decrypt",
@@ -103,12 +121,6 @@
       "source": "Bitcoin Magazine",
       "link": "https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying",
       "pubDate": 1797605361000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797605036000
     },
     {
       "title": "Bitget secures Dubai license for spot and margin crypto trading",
@@ -309,12 +321,6 @@
       "pubDate": 1797533163000
     },
     {
-      "title": "Russia, Brazil move to close gaps in crypto regulation",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797533133000
-    },
-    {
       "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
       "source": "Decrypt",
       "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
@@ -355,12 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
       "pubDate": 1797521254000
-    },
-    {
-      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-      "pubDate": 1797512400000
     }
   ]
 }
