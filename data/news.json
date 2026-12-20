@@ -1,7 +1,13 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797732919776,
+  "generatedAt": 1797756029514,
   "articles": [
+    {
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797752580000
+    },
     {
       "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
       "source": "Bitcoin Magazine",
@@ -331,12 +337,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
       "pubDate": 1797537941000
-    },
-    {
-      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797537906000
     },
     {
       "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
