@@ -1,7 +1,19 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797806542252,
+  "generatedAt": 1797818254553,
   "articles": [
+    {
+      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797816723000
+    },
+    {
+      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+      "pubDate": 1797812522000
+    },
     {
       "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
       "source": "CoinDesk",
@@ -309,12 +321,6 @@
       "pubDate": 1797569026000
     },
     {
-      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797558314000
-    },
-    {
       "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
       "source": "Decrypt",
       "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
@@ -355,12 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
       "pubDate": 1797533163000
-    },
-    {
-      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
-      "pubDate": 1797530518000
     }
   ]
 }
