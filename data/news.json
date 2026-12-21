@@ -1,7 +1,37 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797818254553,
+  "generatedAt": 1797842576270,
   "articles": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797832800000
+    },
+    {
+      "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+      "pubDate": 1797832605000
+    },
+    {
+      "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+      "pubDate": 1797831266000
+    },
+    {
+      "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+      "pubDate": 1797830201000
+    },
+    {
+      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797825123000
+    },
     {
       "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
       "source": "Cointelegraph",
@@ -37,12 +67,6 @@
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1797775200000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797768900000
     },
     {
       "title": "Microsoft accelerates post-quantum encryption development: Reuters",
@@ -315,12 +339,6 @@
       "pubDate": 1797571856000
     },
     {
-      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797569026000
-    },
-    {
       "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
       "source": "Decrypt",
       "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
@@ -333,34 +351,16 @@
       "pubDate": 1797547273000
     },
     {
-      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
-      "pubDate": 1797544022000
-    },
-    {
       "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
       "source": "Decrypt",
       "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
       "pubDate": 1797543352000
     },
     {
-      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-      "pubDate": 1797540273000
-    },
-    {
       "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
       "source": "Decrypt",
       "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
       "pubDate": 1797537941000
-    },
-    {
-      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
-      "pubDate": 1797533163000
     }
   ]
 }
