@@ -1,12 +1,168 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797926034659,
+  "generatedAt": 1797954275418,
   "articles": [
+    {
+      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+      "pubDate": 1797952693000
+    },
+    {
+      "title": "BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/bitgo-btgo-wins-100-million-judgment",
+      "pubDate": 1797952500000
+    },
+    {
+      "title": "Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-45000-heads",
+      "pubDate": 1797949979000
+    },
+    {
+      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797948298000
+    },
+    {
+      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+      "pubDate": 1797946969000
+    },
     {
       "title": "Here’s what happened in crypto today",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797919200000
+      "pubDate": 1797946629000
+    },
+    {
+      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797946339000
+    },
+    {
+      "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+      "pubDate": 1797944809000
+    },
+    {
+      "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797944400000
+    },
+    {
+      "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+      "pubDate": 1797944316000
+    },
+    {
+      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+      "pubDate": 1797944217000
+    },
+    {
+      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+      "pubDate": 1797942201000
+    },
+    {
+      "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797942110000
+    },
+    {
+      "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797940917000
+    },
+    {
+      "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+      "pubDate": 1797940512000
+    },
+    {
+      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797939644000
+    },
+    {
+      "title": "Eclipse announces wind-down 2 years after mainnet launch",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797936792000
+    },
+    {
+      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797934455000
+    },
+    {
+      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+      "pubDate": 1797933907000
+    },
+    {
+      "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+      "pubDate": 1797931929000
+    },
+    {
+      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797931676000
+    },
+    {
+      "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+      "pubDate": 1797927047000
+    },
+    {
+      "title": "Ondo founder’s mother plans to hire new CEO after court victory",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797926140000
+    },
+    {
+      "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+      "pubDate": 1797926126000
+    },
+    {
+      "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
+      "pubDate": 1797920877000
+    },
+    {
+      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+      "pubDate": 1797917285000
+    },
+    {
+      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+      "pubDate": 1797916913000
     },
     {
       "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
@@ -63,10 +219,22 @@
       "pubDate": 1797886824000
     },
     {
+      "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
+      "pubDate": 1797886378000
+    },
+    {
       "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1797885515000
+    },
+    {
+      "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
+      "pubDate": 1797885272000
     },
     {
       "title": "David Zell: Anthropic’s Dangerous Power Games Risk the World",
@@ -99,22 +267,16 @@
       "pubDate": 1797875501000
     },
     {
-      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797874976000
-    },
-    {
       "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
       "source": "Decrypt",
       "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
       "pubDate": 1797872463000
     },
     {
-      "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797871695000
+      "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+      "pubDate": 1797871559000
     },
     {
       "title": "Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%",
@@ -129,28 +291,16 @@
       "pubDate": 1797864900000
     },
     {
-      "title": "Bitcoin Price Falls Below $45,000 as Weekend Rally Fades",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend",
-      "pubDate": 1797863610000
-    },
-    {
-      "title": "Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551",
-      "pubDate": 1797863394000
-    },
-    {
       "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
       "source": "Decrypt",
       "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
       "pubDate": 1797863321000
     },
     {
-      "title": "Aptos community approves post-quantum signatures with 100% support",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797861060000
+      "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+      "pubDate": 1797861570000
     },
     {
       "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
@@ -159,22 +309,16 @@
       "pubDate": 1797860136000
     },
     {
-      "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797859687000
-    },
-    {
       "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
       "source": "Decrypt",
       "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
       "pubDate": 1797859668000
     },
     {
-      "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797857635000
+      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+      "pubDate": 1797857368000
     },
     {
       "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
@@ -183,46 +327,16 @@
       "pubDate": 1797857298000
     },
     {
-      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797855292000
-    },
-    {
       "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
       "source": "Decrypt",
       "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
       "pubDate": 1797849429000
     },
     {
-      "title": "US Senate confirms four new SEC, CFTC commissioners",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797849131000
-    },
-    {
-      "title": "Late Ondo founder’s mother wins key ruling in battle for control",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797848550000
-    },
-    {
-      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797847700000
-    },
-    {
       "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
       "source": "Decrypt",
       "link": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
       "pubDate": 1797846601000
-    },
-    {
-      "title": "Bitget secures MiCA license in Austria, eyes European expansion",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797843600000
     },
     {
       "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
@@ -247,54 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
       "pubDate": 1797622562000
-    },
-    {
-      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-      "pubDate": 1797616323000
-    },
-    {
-      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-      "pubDate": 1797613724000
-    },
-    {
-      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
-      "pubDate": 1797599916000
-    },
-    {
-      "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-      "pubDate": 1797599263000
-    },
-    {
-      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-      "pubDate": 1797598558000
-    },
-    {
-      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-      "pubDate": 1797594030000
-    },
-    {
-      "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
-      "pubDate": 1797589862000
-    },
-    {
-      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-      "pubDate": 1797548381000
     }
   ]
 }
