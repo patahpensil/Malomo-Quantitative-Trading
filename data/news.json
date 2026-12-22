@@ -1,7 +1,97 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797954275418,
+  "generatedAt": 1797974518989,
   "articles": [
+    {
+      "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
+      "pubDate": 1797973325000
+    },
+    {
+      "title": "Gemini expands prediction market business as crypto trading slows",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797971360000
+    },
+    {
+      "title": "Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins",
+      "pubDate": 1797971043000
+    },
+    {
+      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797968713000
+    },
+    {
+      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797967344000
+    },
+    {
+      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797966584000
+    },
+    {
+      "title": "Five of the Best-Performing Crypto Stocks of 2026",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+      "pubDate": 1797966062000
+    },
+    {
+      "title": "KBW Downgrades Coinbase (COIN) on ‘Cryptographic Uncertainty’ as Bitcoin Heads Into 2027",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/kbw-downgrades-coinbase-coin-on",
+      "pubDate": 1797960207000
+    },
+    {
+      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797959735000
+    },
+    {
+      "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
+      "pubDate": 1797958863000
+    },
+    {
+      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+      "pubDate": 1797957560000
+    },
+    {
+      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+      "pubDate": 1797956919000
+    },
+    {
+      "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+      "pubDate": 1797955262000
+    },
+    {
+      "title": "South Korea’s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all",
+      "pubDate": 1797955200000
+    },
+    {
+      "title": "DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/doj-seizes-48-web-domains-used-in-crypto",
+      "pubDate": 1797954300000
+    },
     {
       "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
       "source": "Decrypt",
@@ -201,34 +291,10 @@
       "pubDate": 1797894495000
     },
     {
-      "title": "US Congress passes bill to ban prediction market bets on war, death",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797889233000
-    },
-    {
-      "title": "AI models cast doubt on agentic payments gaining traction in 2027",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797886829000
-    },
-    {
-      "title": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
-      "pubDate": 1797886824000
-    },
-    {
       "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
       "pubDate": 1797886378000
-    },
-    {
-      "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797885515000
     },
     {
       "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
@@ -237,34 +303,10 @@
       "pubDate": 1797885272000
     },
     {
-      "title": "David Zell: Anthropic’s Dangerous Power Games Risk the World",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/david-zell-anthropics-dangerous-power-games-risk-the-world",
-      "pubDate": 1797884286000
-    },
-    {
-      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797881126000
-    },
-    {
       "title": "Top 10 Best-Performing Crypto Assets of 2026",
       "source": "Decrypt",
       "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
       "pubDate": 1797879663000
-    },
-    {
-      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797877601000
-    },
-    {
-      "title": "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap",
-      "pubDate": 1797875501000
     },
     {
       "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
@@ -279,28 +321,10 @@
       "pubDate": 1797871559000
     },
     {
-      "title": "Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds",
-      "pubDate": 1797867900000
-    },
-    {
-      "title": "Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/strive-asst-buys-40-bitcoin-for-million",
-      "pubDate": 1797864900000
-    },
-    {
       "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
       "source": "Decrypt",
       "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
       "pubDate": 1797863321000
-    },
-    {
-      "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
-      "pubDate": 1797861570000
     },
     {
       "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
@@ -313,12 +337,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
       "pubDate": 1797859668000
-    },
-    {
-      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
-      "pubDate": 1797857368000
     },
     {
       "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
@@ -343,24 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
       "pubDate": 1797778864000
-    },
-    {
-      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-      "pubDate": 1797692463000
-    },
-    {
-      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-      "pubDate": 1797629762000
-    },
-    {
-      "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-      "pubDate": 1797622562000
     }
   ]
 }
