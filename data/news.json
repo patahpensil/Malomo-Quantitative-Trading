@@ -1,7 +1,97 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797878980942,
+  "generatedAt": 1797902211750,
   "articles": [
+    {
+      "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
+      "pubDate": 1797900345000
+    },
+    {
+      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797899154000
+    },
+    {
+      "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797897396000
+    },
+    {
+      "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
+      "pubDate": 1797896784000
+    },
+    {
+      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797894495000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797891625000
+    },
+    {
+      "title": "US Congress passes bill to ban prediction market bets on war, death",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797889233000
+    },
+    {
+      "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797886829000
+    },
+    {
+      "title": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
+      "pubDate": 1797886824000
+    },
+    {
+      "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
+      "pubDate": 1797886378000
+    },
+    {
+      "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797885515000
+    },
+    {
+      "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
+      "pubDate": 1797885272000
+    },
+    {
+      "title": "David Zell: Anthropic’s Dangerous Power Games Risk the World",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/david-zell-anthropics-dangerous-power-games-risk-the-world",
+      "pubDate": 1797884286000
+    },
+    {
+      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797881126000
+    },
+    {
+      "title": "Top 10 Best-Performing Crypto Assets of 2026",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+      "pubDate": 1797879663000
+    },
     {
       "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
       "source": "Cointelegraph",
@@ -17,7 +107,7 @@
     {
       "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
       "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1797874976000
     },
     {
@@ -67,12 +157,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
       "pubDate": 1797863321000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797862120000
     },
     {
       "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
@@ -213,12 +297,6 @@
       "pubDate": 1797825123000
     },
     {
-      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797816723000
-    },
-    {
       "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
@@ -231,58 +309,10 @@
       "pubDate": 1797805287000
     },
     {
-      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797793200000
-    },
-    {
-      "title": "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/ariel-deschapell-bitcoin-stands-apart-as-banks-face-ai-hacking-onslaught",
-      "pubDate": 1797782413000
-    },
-    {
       "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
       "source": "Decrypt",
       "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
       "pubDate": 1797778864000
-    },
-    {
-      "title": "How the fight against financial crime is helping criminals",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797775200000
-    },
-    {
-      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797767580000
-    },
-    {
-      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797757500000
-    },
-    {
-      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797752580000
-    },
-    {
-      "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
-      "pubDate": 1797705004000
-    },
-    {
-      "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
-      "pubDate": 1797696011000
     },
     {
       "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
@@ -297,46 +327,16 @@
       "pubDate": 1797692400000
     },
     {
-      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-      "pubDate": 1797685200000
-    },
-    {
-      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-      "pubDate": 1797683940000
-    },
-    {
-      "title": "Binance restricts KuCoin transactions following EU sanctions",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797631548000
-    },
-    {
       "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
       "source": "Decrypt",
       "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
       "pubDate": 1797629762000
     },
     {
-      "title": "Marty Bent: The Real Endgame Behind the AI and Quantum Panic",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic",
-      "pubDate": 1797627602000
-    },
-    {
       "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
       "source": "Decrypt",
       "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
       "pubDate": 1797622562000
-    },
-    {
-      "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
-      "pubDate": 1797621372000
     },
     {
       "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
