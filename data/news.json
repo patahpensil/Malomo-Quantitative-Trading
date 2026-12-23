@@ -1,7 +1,37 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797989957468,
+  "generatedAt": 1798015162305,
   "articles": [
+    {
+      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+      "pubDate": 1798008182000
+    },
+    {
+      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+      "pubDate": 1798005751000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798005442000
+    },
+    {
+      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+      "pubDate": 1798003299000
+    },
+    {
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797998843000
+    },
     {
       "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
       "source": "Cointelegraph",
@@ -9,16 +39,10 @@
       "pubDate": 1797987318000
     },
     {
-      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1797980548000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797979282000
     },
     {
       "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
@@ -285,34 +309,10 @@
       "pubDate": 1797917285000
     },
     {
-      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
-      "pubDate": 1797916913000
-    },
-    {
       "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1797910581000
-    },
-    {
-      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797899154000
-    },
-    {
-      "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
-      "pubDate": 1797886378000
-    },
-    {
-      "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
-      "pubDate": 1797885272000
     },
     {
       "title": "Top 10 Best-Performing Crypto Assets of 2026",
