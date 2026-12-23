@@ -1,7 +1,67 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1797974518989,
+  "generatedAt": 1797989957468,
   "articles": [
+    {
+      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797987318000
+    },
+    {
+      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797980548000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1797979282000
+    },
+    {
+      "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
+      "pubDate": 1797978634000
+    },
+    {
+      "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
+      "pubDate": 1797978600000
+    },
+    {
+      "title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
+      "pubDate": 1797977475000
+    },
+    {
+      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+      "pubDate": 1797977069000
+    },
+    {
+      "title": "Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/dhaval-joshi-ais-hidden-depreciation-risk-could-force-the-feds-hand",
+      "pubDate": 1797975928000
+    },
+    {
+      "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness",
+      "pubDate": 1797975900000
+    },
+    {
+      "title": "Lyn Alden & Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap",
+      "pubDate": 1797973862000
+    },
     {
       "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
       "source": "Bitcoin Magazine",
@@ -87,28 +147,10 @@
       "pubDate": 1797955200000
     },
     {
-      "title": "DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/doj-seizes-48-web-domains-used-in-crypto",
-      "pubDate": 1797954300000
-    },
-    {
       "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
       "source": "Decrypt",
       "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
       "pubDate": 1797952693000
-    },
-    {
-      "title": "BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/bitgo-btgo-wins-100-million-judgment",
-      "pubDate": 1797952500000
-    },
-    {
-      "title": "Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-45000-heads",
-      "pubDate": 1797949979000
     },
     {
       "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
@@ -121,12 +163,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
       "pubDate": 1797946969000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797946629000
     },
     {
       "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
@@ -147,7 +183,7 @@
       "pubDate": 1797944400000
     },
     {
-      "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+      "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
       "pubDate": 1797944316000
@@ -261,34 +297,10 @@
       "pubDate": 1797910581000
     },
     {
-      "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
-      "pubDate": 1797900345000
-    },
-    {
       "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1797899154000
-    },
-    {
-      "title": "Bangladesh banks begin restoring online services after cyberattack fears",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797897396000
-    },
-    {
-      "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
-      "pubDate": 1797896784000
-    },
-    {
-      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797894495000
     },
     {
       "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
@@ -313,12 +325,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
       "pubDate": 1797872463000
-    },
-    {
-      "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
-      "pubDate": 1797871559000
     },
     {
       "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
@@ -355,12 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
       "pubDate": 1797846601000
-    },
-    {
-      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
-      "pubDate": 1797778864000
     }
   ]
 }
