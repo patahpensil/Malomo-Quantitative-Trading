@@ -1,7 +1,49 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798076729086,
+  "generatedAt": 1798101583563,
   "articles": [
+    {
+      "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+      "pubDate": 1798098072000
+    },
+    {
+      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
+      "pubDate": 1798092738000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798092000000
+    },
+    {
+      "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+      "pubDate": 1798091983000
+    },
+    {
+      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+      "pubDate": 1798090095000
+    },
+    {
+      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798086425000
+    },
+    {
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798080787000
+    },
     {
       "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
       "source": "Cointelegraph",
@@ -31,12 +73,6 @@
       "source": "Bitcoin Magazine",
       "link": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
       "pubDate": 1798061111000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798060740000
     },
     {
       "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
@@ -255,18 +291,6 @@
       "pubDate": 1797971360000
     },
     {
-      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797968713000
-    },
-    {
-      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797967344000
-    },
-    {
       "title": "Five of the Best-Performing Crypto Stocks of 2026",
       "source": "Decrypt",
       "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
@@ -327,34 +351,10 @@
       "pubDate": 1797944217000
     },
     {
-      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
-      "pubDate": 1797942201000
-    },
-    {
-      "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
-      "pubDate": 1797940512000
-    },
-    {
       "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
       "source": "Decrypt",
       "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
       "pubDate": 1797933907000
-    },
-    {
-      "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
-      "pubDate": 1797931929000
-    },
-    {
-      "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
-      "pubDate": 1797927047000
     },
     {
       "title": "Top 10 Best-Performing Crypto Assets of 2026",
