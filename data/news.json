@@ -1,7 +1,43 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798129158334,
+  "generatedAt": 1798147532841,
   "articles": [
+    {
+      "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
+      "pubDate": 1798140624000
+    },
+    {
+      "title": "The Best AI Large Language Models of 2026",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+      "pubDate": 1798135263000
+    },
+    {
+      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798135200000
+    },
+    {
+      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798133514000
+    },
+    {
+      "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
+      "pubDate": 1798133407000
+    },
+    {
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798129560000
+    },
     {
       "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
       "source": "Decrypt",
@@ -21,7 +57,7 @@
       "pubDate": 1798118701000
     },
     {
-      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
       "pubDate": 1798118263000
@@ -177,18 +213,6 @@
       "pubDate": 1798041540000
     },
     {
-      "title": "Zelenskyy Signs Ukraine Crypto Legalization Law, With Changes Agreed With the IMF Due by March 2027",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/zelenskyy-signs-ukraine-crypto-legalize",
-      "pubDate": 1798040336000
-    },
-    {
-      "title": "Independent Evaluator Says Anthropic’s AI Agents Lied and Cheated More Than the Company Knew",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/independent-evaluator-says-anthropics",
-      "pubDate": 1798039018000
-    },
-    {
       "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
       "source": "Decrypt",
       "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
@@ -267,18 +291,6 @@
       "pubDate": 1798022630000
     },
     {
-      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798018694000
-    },
-    {
-      "title": "China takes another swing at Bitcoin mining, this time targets rig production",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798016417000
-    },
-    {
       "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
@@ -295,12 +307,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
       "pubDate": 1798003299000
-    },
-    {
-      "title": "Governments take services offline as AI hackers threaten Christmas",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797998843000
     },
     {
       "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
@@ -355,12 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
       "pubDate": 1797944809000
-    },
-    {
-      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
-      "pubDate": 1797944217000
     }
   ]
 }
