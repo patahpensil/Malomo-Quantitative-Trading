@@ -1,7 +1,49 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798101583563,
+  "generatedAt": 1798129158334,
   "articles": [
+    {
+      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+      "pubDate": 1798128062000
+    },
+    {
+      "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+      "pubDate": 1798120863000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798118701000
+    },
+    {
+      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+      "pubDate": 1798118263000
+    },
+    {
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798115056000
+    },
+    {
+      "title": "US Treasury finalizes rules for state oversight of stablecoins",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798109782000
+    },
+    {
+      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798103288000
+    },
     {
       "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
       "source": "CoinDesk",
@@ -13,12 +55,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
       "pubDate": 1798092738000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798092000000
     },
     {
       "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
@@ -267,28 +303,10 @@
       "pubDate": 1797998843000
     },
     {
-      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797987318000
-    },
-    {
-      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797980548000
-    },
-    {
       "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
       "pubDate": 1797977069000
-    },
-    {
-      "title": "Gemini expands prediction market business as crypto trading slows",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1797971360000
     },
     {
       "title": "Five of the Best-Performing Crypto Stocks of 2026",
@@ -339,28 +357,10 @@
       "pubDate": 1797944809000
     },
     {
-      "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
-      "pubDate": 1797944316000
-    },
-    {
       "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
       "source": "Decrypt",
       "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
       "pubDate": 1797944217000
-    },
-    {
-      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
-      "pubDate": 1797933907000
-    },
-    {
-      "title": "Top 10 Best-Performing Crypto Assets of 2026",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
-      "pubDate": 1797879663000
     }
   ]
 }
