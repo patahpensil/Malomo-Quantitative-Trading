@@ -1,7 +1,37 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798162825540,
+  "generatedAt": 1798188712129,
   "articles": [
+    {
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798188247000
+    },
+    {
+      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+      "pubDate": 1798181119000
+    },
+    {
+      "title": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+      "pubDate": 1798179141000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798178400000
+    },
+    {
+      "title": "6 of the biggest crypto security questions this year",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798163340000
+    },
     {
       "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
       "source": "Bitcoin Magazine",
@@ -49,12 +79,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
       "pubDate": 1798120863000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798118701000
     },
     {
       "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
@@ -273,18 +297,6 @@
       "pubDate": 1798023930000
     },
     {
-      "title": "How to survive a merry little crypto interrogation this Christmas",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798023600000
-    },
-    {
-      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798022696000
-    },
-    {
       "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
       "source": "Decrypt",
       "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
@@ -333,12 +345,6 @@
       "pubDate": 1797957560000
     },
     {
-      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
-      "pubDate": 1797956919000
-    },
-    {
       "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
       "source": "Decrypt",
       "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
@@ -349,12 +355,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
       "pubDate": 1797952693000
-    },
-    {
-      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
-      "pubDate": 1797946969000
     },
     {
       "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
