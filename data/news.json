@@ -1,7 +1,85 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798188712129,
+  "generatedAt": 1798215975595,
   "articles": [
+    {
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798214698000
+    },
+    {
+      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+      "pubDate": 1798214464000
+    },
+    {
+      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "pubDate": 1798210800000
+    },
+    {
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "pubDate": 1798208670000
+    },
+    {
+      "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+      "pubDate": 1798207263000
+    },
+    {
+      "title": "Bitcoin: The Fed Stole Christmas",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+      "pubDate": 1798207205000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798205618000
+    },
+    {
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798205501000
+    },
+    {
+      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+      "pubDate": 1798203600000
+    },
+    {
+      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+      "pubDate": 1798201800000
+    },
+    {
+      "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+      "pubDate": 1798198200000
+    },
+    {
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798191745000
+    },
+    {
+      "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+      "pubDate": 1798191478000
+    },
     {
       "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
       "source": "Cointelegraph",
@@ -15,16 +93,10 @@
       "pubDate": 1798181119000
     },
     {
-      "title": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
+      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
       "pubDate": 1798179141000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798178400000
     },
     {
       "title": "6 of the biggest crypto security questions this year",
@@ -231,12 +303,6 @@
       "pubDate": 1798041600000
     },
     {
-      "title": "Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
-      "pubDate": 1798041540000
-    },
-    {
       "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
       "source": "Decrypt",
       "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
@@ -255,22 +321,10 @@
       "pubDate": 1798030581000
     },
     {
-      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798030494000
-    },
-    {
       "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
       "source": "Decrypt",
       "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
       "pubDate": 1798029651000
-    },
-    {
-      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798029044000
     },
     {
       "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
@@ -279,52 +333,16 @@
       "pubDate": 1798027741000
     },
     {
-      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798026368000
-    },
-    {
       "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
       "source": "Decrypt",
       "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
       "pubDate": 1798025892000
     },
     {
-      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
-      "pubDate": 1798023930000
-    },
-    {
       "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
       "source": "Decrypt",
       "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
       "pubDate": 1798022630000
-    },
-    {
-      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
-      "pubDate": 1798008182000
-    },
-    {
-      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-      "pubDate": 1798005751000
-    },
-    {
-      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-      "pubDate": 1798003299000
-    },
-    {
-      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-      "pubDate": 1797977069000
     },
     {
       "title": "Five of the Best-Performing Crypto Stocks of 2026",
@@ -339,28 +357,10 @@
       "pubDate": 1797958863000
     },
     {
-      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
-      "pubDate": 1797957560000
-    },
-    {
       "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
       "source": "Decrypt",
       "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
       "pubDate": 1797955262000
-    },
-    {
-      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
-      "pubDate": 1797952693000
-    },
-    {
-      "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
-      "pubDate": 1797944809000
     }
   ]
 }
