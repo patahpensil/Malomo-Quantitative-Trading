@@ -1,7 +1,25 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798215975595,
+  "generatedAt": 1798234184544,
   "articles": [
+    {
+      "title": "The 10 Most-Hyped Crypto Projects of 2026",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+      "pubDate": 1798221662000
+    },
+    {
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798221600000
+    },
+    {
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "pubDate": 1798218000000
+    },
     {
       "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
       "source": "Cointelegraph",
@@ -279,12 +297,6 @@
       "pubDate": 1798046100000
     },
     {
-      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798046091000
-    },
-    {
       "title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
       "source": "Bitcoin Magazine",
       "link": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
@@ -327,12 +339,6 @@
       "pubDate": 1798029651000
     },
     {
-      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
-      "pubDate": 1798027741000
-    },
-    {
       "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
       "source": "Decrypt",
       "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
@@ -355,12 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
       "pubDate": 1797958863000
-    },
-    {
-      "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
-      "pubDate": 1797955262000
     }
   ]
 }
