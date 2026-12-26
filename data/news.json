@@ -1,7 +1,31 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798296582200,
+  "generatedAt": 1798312859630,
   "articles": [
+    {
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798308000000
+    },
+    {
+      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "pubDate": 1798306200000
+    },
+    {
+      "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+      "pubDate": 1798304463000
+    },
+    {
+      "title": "Every AI Tool You Need in 2027",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+      "pubDate": 1798297263000
+    },
     {
       "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
       "source": "CoinDesk",
@@ -231,12 +255,6 @@
       "pubDate": 1798092738000
     },
     {
-      "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
-      "pubDate": 1798091983000
-    },
-    {
       "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -291,12 +309,6 @@
       "pubDate": 1798056062000
     },
     {
-      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798052413000
-    },
-    {
       "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
       "source": "Bitcoin Magazine",
       "link": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
@@ -349,18 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
       "pubDate": 1798022630000
-    },
-    {
-      "title": "Five of the Best-Performing Crypto Stocks of 2026",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
-      "pubDate": 1797966062000
-    },
-    {
-      "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
-      "pubDate": 1797958863000
     }
   ]
 }
