@@ -1,7 +1,13 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798248851326,
+  "generatedAt": 1798271143880,
   "articles": [
+    {
+      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "pubDate": 1798250400000
+    },
     {
       "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
       "source": "Cointelegraph",
@@ -325,12 +331,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
       "pubDate": 1798031786000
-    },
-    {
-      "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-      "pubDate": 1798030581000
     },
     {
       "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
