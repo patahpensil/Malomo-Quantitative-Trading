@@ -1,7 +1,19 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798271143880,
+  "generatedAt": 1798296582200,
   "articles": [
+    {
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "pubDate": 1798288200000
+    },
+    {
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798286400000
+    },
     {
       "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
       "source": "CoinDesk",
@@ -225,12 +237,6 @@
       "pubDate": 1798091983000
     },
     {
-      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
-      "pubDate": 1798090095000
-    },
-    {
       "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -289,12 +295,6 @@
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1798052413000
-    },
-    {
-      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798049308000
     },
     {
       "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
