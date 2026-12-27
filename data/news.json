@@ -1,7 +1,25 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798363130136,
+  "generatedAt": 1798389049377,
   "articles": [
+    {
+      "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+      "pubDate": 1798383663000
+    },
+    {
+      "title": "The West is building walls. Build your plan B first",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798380000000
+    },
+    {
+      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798372800000
+    },
     {
       "title": "US crypto regulation: The year in review and what’s at stake in 2027",
       "source": "Cointelegraph",
@@ -267,18 +285,6 @@
       "pubDate": 1798080787000
     },
     {
-      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798075706000
-    },
-    {
-      "title": "5 unsettling ways AI could change privacy forever",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798071648000
-    },
-    {
       "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
       "source": "Bitcoin Magazine",
       "link": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
@@ -355,12 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
       "pubDate": 1798025892000
-    },
-    {
-      "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-      "pubDate": 1798022630000
     }
   ]
 }
