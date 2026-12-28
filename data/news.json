@@ -1,7 +1,163 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798444568096,
+  "generatedAt": 1798483932685,
   "articles": [
+    {
+      "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+      "pubDate": 1798480247000
+    },
+    {
+      "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
+      "pubDate": 1798479360000
+    },
+    {
+      "title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
+      "pubDate": 1798479023000
+    },
+    {
+      "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+      "pubDate": 1798477081000
+    },
+    {
+      "title": "The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/print/the-global-issue-the-trust-protocol-how-kibera-is-building-a-bitcoin-economy-meant-to-outlive-its-founders",
+      "pubDate": 1798477039000
+    },
+    {
+      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798476209000
+    },
+    {
+      "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+      "pubDate": 1798474935000
+    },
+    {
+      "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
+      "pubDate": 1798473821000
+    },
+    {
+      "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
+      "pubDate": 1798470063000
+    },
+    {
+      "title": "Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344",
+      "pubDate": 1798469878000
+    },
+    {
+      "title": "Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike",
+      "pubDate": 1798467990000
+    },
+    {
+      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798467423000
+    },
+    {
+      "title": "Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
+      "pubDate": 1798466654000
+    },
+    {
+      "title": "Vietnam grants first crypto exchange license to SCEX",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798465721000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798464605000
+    },
+    {
+      "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798462944000
+    },
+    {
+      "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798460169000
+    },
+    {
+      "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
+      "pubDate": 1798459263000
+    },
+    {
+      "title": "Can crypto self-custody survive the next decade?",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798459200000
+    },
+    {
+      "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798458991000
+    },
+    {
+      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798457987000
+    },
+    {
+      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798454195000
+    },
+    {
+      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
+      "pubDate": 1798453249000
+    },
+    {
+      "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798452134000
+    },
+    {
+      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+      "pubDate": 1798446930000
+    },
+    {
+      "title": "China warns of crypto mining malware targeting AI developers",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798446825000
+    },
     {
       "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
       "source": "CoinDesk",
@@ -13,12 +169,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
       "pubDate": 1798441671000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798437600000
     },
     {
       "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
@@ -81,6 +231,12 @@
       "pubDate": 1798383663000
     },
     {
+      "title": "Mark Valek: The Sovereign Debt Crisis Is Just Beginning",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/mark-valek-the-sovereign-debt-crisis-is-just-beginning",
+      "pubDate": 1798383607000
+    },
+    {
       "title": "The West is building walls. Build your plan B first",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -135,34 +291,16 @@
       "pubDate": 1798250400000
     },
     {
-      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798235446000
-    },
-    {
       "title": "The 10 Most-Hyped Crypto Projects of 2026",
       "source": "Decrypt",
       "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
       "pubDate": 1798221662000
     },
     {
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798221600000
-    },
-    {
       "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
       "pubDate": 1798218000000
-    },
-    {
-      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798214698000
     },
     {
       "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
@@ -195,46 +333,10 @@
       "pubDate": 1798207205000
     },
     {
-      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798205501000
-    },
-    {
       "title": "The SEC is breaking down the barriers between Wall Street and crypto",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
       "pubDate": 1798203600000
-    },
-    {
-      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
-      "pubDate": 1798201800000
-    },
-    {
-      "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
-      "pubDate": 1798198200000
-    },
-    {
-      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798191745000
-    },
-    {
-      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798188247000
-    },
-    {
-      "title": "6 of the biggest crypto security questions this year",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798163340000
     },
     {
       "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
@@ -249,30 +351,6 @@
       "pubDate": 1798135263000
     },
     {
-      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798135200000
-    },
-    {
-      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798133514000
-    },
-    {
-      "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
-      "pubDate": 1798133407000
-    },
-    {
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798129560000
-    },
-    {
       "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
       "source": "Decrypt",
       "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
@@ -283,84 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
       "pubDate": 1798120863000
-    },
-    {
-      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798115056000
-    },
-    {
-      "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
-      "pubDate": 1798067720000
-    },
-    {
-      "title": "Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
-      "pubDate": 1798064130000
-    },
-    {
-      "title": "T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
-      "pubDate": 1798061111000
-    },
-    {
-      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-      "pubDate": 1798059663000
-    },
-    {
-      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-      "pubDate": 1798056062000
-    },
-    {
-      "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
-      "pubDate": 1798046100000
-    },
-    {
-      "title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
-      "pubDate": 1798044396000
-    },
-    {
-      "title": "House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/house-leaders-urge-financial-institutions",
-      "pubDate": 1798043888000
-    },
-    {
-      "title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
-      "pubDate": 1798041600000
-    },
-    {
-      "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-      "pubDate": 1798036453000
-    },
-    {
-      "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
-      "pubDate": 1798031786000
-    },
-    {
-      "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
-      "pubDate": 1798029651000
     }
   ]
 }
