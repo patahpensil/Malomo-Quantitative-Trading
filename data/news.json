@@ -1,7 +1,61 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798419130212,
+  "generatedAt": 1798444568096,
   "articles": [
+    {
+      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+      "pubDate": 1798444470000
+    },
+    {
+      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
+      "pubDate": 1798441671000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798437600000
+    },
+    {
+      "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+      "pubDate": 1798435888000
+    },
+    {
+      "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+      "pubDate": 1798434530000
+    },
+    {
+      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798433419000
+    },
+    {
+      "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+      "pubDate": 1798430665000
+    },
+    {
+      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798428504000
+    },
+    {
+      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798422083000
+    },
     {
       "title": "How to talk to journalists: State of Crypto",
       "source": "CoinDesk",
@@ -141,12 +195,6 @@
       "pubDate": 1798207205000
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798205618000
-    },
-    {
       "title": "Coinbase confirms exploit on Christmas, says user funds safe",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
@@ -177,28 +225,10 @@
       "pubDate": 1798191745000
     },
     {
-      "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
-      "pubDate": 1798191478000
-    },
-    {
       "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1798188247000
-    },
-    {
-      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-      "pubDate": 1798181119000
-    },
-    {
-      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-      "pubDate": 1798179141000
     },
     {
       "title": "6 of the biggest crypto security questions this year",
@@ -255,40 +285,10 @@
       "pubDate": 1798120863000
     },
     {
-      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
-      "pubDate": 1798118263000
-    },
-    {
       "title": "Russia’s largest bank Sberbank rolls out crypto trading",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1798115056000
-    },
-    {
-      "title": "US Treasury finalizes rules for state oversight of stablecoins",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798109782000
-    },
-    {
-      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798103288000
-    },
-    {
-      "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
-      "pubDate": 1798098072000
-    },
-    {
-      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798086425000
     },
     {
       "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
