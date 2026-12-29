@@ -1,7 +1,49 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798510638962,
+  "generatedAt": 1798538145331,
   "articles": [
+    {
+      "title": "Lido plans January governance vote for post-quantum staking transition",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798537338000
+    },
+    {
+      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798532949000
+    },
+    {
+      "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+      "pubDate": 1798527923000
+    },
+    {
+      "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
+      "pubDate": 1798527328000
+    },
+    {
+      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+      "pubDate": 1798521002000
+    },
+    {
+      "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798520250000
+    },
+    {
+      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+      "pubDate": 1798519920000
+    },
     {
       "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
       "source": "Cointelegraph",
@@ -237,28 +279,10 @@
       "pubDate": 1798434530000
     },
     {
-      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798433419000
-    },
-    {
       "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
       "pubDate": 1798430665000
-    },
-    {
-      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798428504000
-    },
-    {
-      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798422083000
     },
     {
       "title": "How to talk to journalists: State of Crypto",
@@ -309,40 +333,16 @@
       "pubDate": 1798288200000
     },
     {
-      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
-      "pubDate": 1798250400000
-    },
-    {
       "title": "The 10 Most-Hyped Crypto Projects of 2026",
       "source": "Decrypt",
       "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
       "pubDate": 1798221662000
     },
     {
-      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
-      "pubDate": 1798218000000
-    },
-    {
       "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
       "source": "Decrypt",
       "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
       "pubDate": 1798214464000
-    },
-    {
-      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
-      "pubDate": 1798210800000
-    },
-    {
-      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-      "pubDate": 1798208670000
     },
     {
       "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
