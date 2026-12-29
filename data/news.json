@@ -1,7 +1,145 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798538145331,
+  "generatedAt": 1798566656427,
   "articles": [
+    {
+      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798566109000
+    },
+    {
+      "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+      "pubDate": 1798565420000
+    },
+    {
+      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798563151000
+    },
+    {
+      "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+      "pubDate": 1798562077000
+    },
+    {
+      "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
+      "pubDate": 1798558565000
+    },
+    {
+      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798556400000
+    },
+    {
+      "title": "How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/business/how-bitcoin-backed-loans-and-sba-loans",
+      "pubDate": 1798554600000
+    },
+    {
+      "title": "Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/vietnam-grants-scex-its-first-crypto-exchange-license-as-domestic-investors-face-six-month-deadline",
+      "pubDate": 1798553700000
+    },
+    {
+      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798552005000
+    },
+    {
+      "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
+      "pubDate": 1798551900000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798550908000
+    },
+    {
+      "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
+      "pubDate": 1798550100000
+    },
+    {
+      "title": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
+      "pubDate": 1798549254000
+    },
+    {
+      "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+      "pubDate": 1798549132000
+    },
+    {
+      "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798548706000
+    },
+    {
+      "title": "Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/nomura-nmr-agrees-to-sell-laser-digital",
+      "pubDate": 1798547965000
+    },
+    {
+      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798546314000
+    },
+    {
+      "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
+      "pubDate": 1798545706000
+    },
+    {
+      "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+      "pubDate": 1798545664000
+    },
+    {
+      "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+      "pubDate": 1798542928000
+    },
+    {
+      "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798542020000
+    },
+    {
+      "title": "Crypto’s biggest market winners and losers of 2026",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798542000000
+    },
+    {
+      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798540556000
+    },
     {
       "title": "Lido plans January governance vote for post-quantum staking transition",
       "source": "Cointelegraph",
@@ -55,12 +193,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
       "pubDate": 1798495921000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798495147000
     },
     {
       "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
@@ -159,46 +291,10 @@
       "pubDate": 1798470063000
     },
     {
-      "title": "Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344",
-      "pubDate": 1798469878000
-    },
-    {
-      "title": "Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike",
-      "pubDate": 1798467990000
-    },
-    {
       "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1798467423000
-    },
-    {
-      "title": "Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
-      "pubDate": 1798466654000
-    },
-    {
-      "title": "Vietnam grants first crypto exchange license to SCEX",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798465721000
-    },
-    {
-      "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798462944000
-    },
-    {
-      "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798460169000
     },
     {
       "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
@@ -207,52 +303,16 @@
       "pubDate": 1798459263000
     },
     {
-      "title": "Can crypto self-custody survive the next decade?",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798459200000
-    },
-    {
-      "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798458991000
-    },
-    {
-      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798457987000
-    },
-    {
-      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798454195000
-    },
-    {
       "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
       "pubDate": 1798453249000
     },
     {
-      "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798452134000
-    },
-    {
       "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
       "pubDate": 1798446930000
-    },
-    {
-      "title": "China warns of crypto mining malware targeting AI developers",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798446825000
     },
     {
       "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
@@ -285,12 +345,6 @@
       "pubDate": 1798430665000
     },
     {
-      "title": "How to talk to journalists: State of Crypto",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
-      "pubDate": 1798399800000
-    },
-    {
       "title": "The Year in Gaming 2026: AI Changes the Game",
       "source": "Decrypt",
       "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
@@ -303,64 +357,10 @@
       "pubDate": 1798383663000
     },
     {
-      "title": "Mark Valek: The Sovereign Debt Crisis Is Just Beginning",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/mark-valek-the-sovereign-debt-crisis-is-just-beginning",
-      "pubDate": 1798383607000
-    },
-    {
-      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-      "pubDate": 1798306200000
-    },
-    {
       "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
       "source": "Decrypt",
       "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
       "pubDate": 1798304463000
-    },
-    {
-      "title": "Every AI Tool You Need in 2027",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
-      "pubDate": 1798297263000
-    },
-    {
-      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
-      "pubDate": 1798288200000
-    },
-    {
-      "title": "The 10 Most-Hyped Crypto Projects of 2026",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
-      "pubDate": 1798221662000
-    },
-    {
-      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-      "pubDate": 1798214464000
-    },
-    {
-      "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
-      "pubDate": 1798207263000
-    },
-    {
-      "title": "Bitcoin: The Fed Stole Christmas",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
-      "pubDate": 1798207205000
-    },
-    {
-      "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
-      "pubDate": 1798140624000
     }
   ]
 }
