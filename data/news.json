@@ -1,7 +1,67 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798483932685,
+  "generatedAt": 1798510638962,
   "articles": [
+    {
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798503645000
+    },
+    {
+      "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+      "pubDate": 1798495921000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798495147000
+    },
+    {
+      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798492485000
+    },
+    {
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798491372000
+    },
+    {
+      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+      "pubDate": 1798490064000
+    },
+    {
+      "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+      "pubDate": 1798489792000
+    },
+    {
+      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798486806000
+    },
+    {
+      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798485430000
+    },
+    {
+      "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+      "pubDate": 1798484190000
+    },
     {
       "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
       "source": "Decrypt",
@@ -85,12 +145,6 @@
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1798465721000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798464605000
     },
     {
       "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
@@ -219,12 +273,6 @@
       "pubDate": 1798394463000
     },
     {
-      "title": "The $10B question: Where is crypto safe after 2026?",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798394400000
-    },
-    {
       "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
       "source": "Decrypt",
       "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
@@ -235,24 +283,6 @@
       "source": "Bitcoin Magazine",
       "link": "https://bitcoinmagazine.com/videos/mark-valek-the-sovereign-debt-crisis-is-just-beginning",
       "pubDate": 1798383607000
-    },
-    {
-      "title": "The West is building walls. Build your plan B first",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798380000000
-    },
-    {
-      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798372800000
-    },
-    {
-      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798308000000
     },
     {
       "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
@@ -277,12 +307,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
       "pubDate": 1798288200000
-    },
-    {
-      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798286400000
     },
     {
       "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
@@ -333,34 +357,10 @@
       "pubDate": 1798207205000
     },
     {
-      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
-      "pubDate": 1798203600000
-    },
-    {
       "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
       "source": "Bitcoin Magazine",
       "link": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
       "pubDate": 1798140624000
-    },
-    {
-      "title": "The Best AI Large Language Models of 2026",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
-      "pubDate": 1798135263000
-    },
-    {
-      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-      "pubDate": 1798128062000
-    },
-    {
-      "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
-      "pubDate": 1798120863000
     }
   ]
 }
