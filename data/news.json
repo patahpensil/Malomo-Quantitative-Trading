@@ -1,7 +1,13 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798586668754,
+  "generatedAt": 1798602067859,
   "articles": [
+    {
+      "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798595658000
+    },
     {
       "title": "21Shares to shutter 9 US crypto ETFs in January",
       "source": "Cointelegraph",
@@ -259,12 +265,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
       "pubDate": 1798521002000
-    },
-    {
-      "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798520250000
     },
     {
       "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
