@@ -1,7 +1,97 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798602067859,
+  "generatedAt": 1798631009296,
   "articles": [
+    {
+      "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+      "pubDate": 1798628463000
+    },
+    {
+      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798628400000
+    },
+    {
+      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798626356000
+    },
+    {
+      "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
+      "pubDate": 1798625747000
+    },
+    {
+      "title": "Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks",
+      "pubDate": 1798625699000
+    },
+    {
+      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798624866000
+    },
+    {
+      "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
+      "pubDate": 1798622282000
+    },
+    {
+      "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798618175000
+    },
+    {
+      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798616657000
+    },
+    {
+      "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
+      "pubDate": 1798610460000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798610400000
+    },
+    {
+      "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
+      "pubDate": 1798609636000
+    },
+    {
+      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+      "pubDate": 1798607077000
+    },
+    {
+      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+      "pubDate": 1798606201000
+    },
+    {
+      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798603096000
+    },
     {
       "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
       "source": "Cointelegraph",
@@ -13,12 +103,6 @@
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1798585360000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798582786000
     },
     {
       "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
@@ -195,12 +279,6 @@
       "pubDate": 1798547965000
     },
     {
-      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798546314000
-    },
-    {
       "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
       "source": "Decrypt",
       "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
@@ -217,36 +295,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
       "pubDate": 1798542928000
-    },
-    {
-      "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798542020000
-    },
-    {
-      "title": "Crypto’s biggest market winners and losers of 2026",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798542000000
-    },
-    {
-      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798540556000
-    },
-    {
-      "title": "Lido plans January governance vote for post-quantum staking transition",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798537338000
-    },
-    {
-      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798532949000
     },
     {
       "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
@@ -277,12 +325,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
       "pubDate": 1798495921000
-    },
-    {
-      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
-      "pubDate": 1798490064000
     },
     {
       "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
@@ -319,48 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
       "pubDate": 1798477081000
-    },
-    {
-      "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
-      "pubDate": 1798474935000
-    },
-    {
-      "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
-      "pubDate": 1798470063000
-    },
-    {
-      "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
-      "pubDate": 1798459263000
-    },
-    {
-      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
-      "pubDate": 1798453249000
-    },
-    {
-      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-      "pubDate": 1798446930000
-    },
-    {
-      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
-      "pubDate": 1798444470000
-    },
-    {
-      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
-      "pubDate": 1798441671000
     }
   ]
 }
