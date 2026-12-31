@@ -1,7 +1,79 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798658515791,
+  "generatedAt": 1798677391680,
   "articles": [
+    {
+      "title": "US agencies name cryptographic algorithms at risk from AI advances",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798673218000
+    },
+    {
+      "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+      "pubDate": 1798670185000
+    },
+    {
+      "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+      "pubDate": 1798670073000
+    },
+    {
+      "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
+      "pubDate": 1798669959000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798669194000
+    },
+    {
+      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798668687000
+    },
+    {
+      "title": "Fed officials float larger rate hikes as inflation progress stalls",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798667173000
+    },
+    {
+      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+      "pubDate": 1798666983000
+    },
+    {
+      "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+      "pubDate": 1798664212000
+    },
+    {
+      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798661065000
+    },
+    {
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798659507000
+    },
+    {
+      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+      "pubDate": 1798659124000
+    },
     {
       "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
       "source": "Cointelegraph",
@@ -97,12 +169,6 @@
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1798638537000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798636830000
     },
     {
       "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
@@ -219,36 +285,6 @@
       "pubDate": 1798603096000
     },
     {
-      "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798595658000
-    },
-    {
-      "title": "21Shares to shutter 9 US crypto ETFs in January",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798585360000
-    },
-    {
-      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798582363000
-    },
-    {
-      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798582194000
-    },
-    {
-      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798581585000
-    },
-    {
       "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
       "source": "Decrypt",
       "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
@@ -309,40 +345,10 @@
       "pubDate": 1798562077000
     },
     {
-      "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
-      "pubDate": 1798558565000
-    },
-    {
       "title": "How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk",
       "source": "Bitcoin Magazine",
       "link": "https://bitcoinmagazine.com/business/how-bitcoin-backed-loans-and-sba-loans",
       "pubDate": 1798554600000
-    },
-    {
-      "title": "Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/vietnam-grants-scex-its-first-crypto-exchange-license-as-domestic-investors-face-six-month-deadline",
-      "pubDate": 1798553700000
-    },
-    {
-      "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
-      "pubDate": 1798551900000
-    },
-    {
-      "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
-      "pubDate": 1798550100000
-    },
-    {
-      "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
-      "pubDate": 1798549132000
     },
     {
       "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
@@ -355,12 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
       "pubDate": 1798545664000
-    },
-    {
-      "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
-      "pubDate": 1798495921000
     }
   ]
 }
