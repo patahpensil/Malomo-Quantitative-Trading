@@ -1,12 +1,54 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798701223005,
+  "generatedAt": 1798731530629,
   "articles": [
+    {
+      "title": "Crypto's center of gravity moves to New York",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
+      "pubDate": 1798729200000
+    },
     {
       "title": "Here’s what happened in crypto today",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798696800000
+      "pubDate": 1798726218000
+    },
+    {
+      "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+      "pubDate": 1798725662000
+    },
+    {
+      "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798720829000
+    },
+    {
+      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798720200000
+    },
+    {
+      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798712750000
+    },
+    {
+      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798706309000
+    },
+    {
+      "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+      "pubDate": 1798702155000
     },
     {
       "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
@@ -225,18 +267,6 @@
       "pubDate": 1798628463000
     },
     {
-      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798628400000
-    },
-    {
-      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798626356000
-    },
-    {
       "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
@@ -249,22 +279,10 @@
       "pubDate": 1798625699000
     },
     {
-      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798624866000
-    },
-    {
       "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
       "pubDate": 1798622282000
-    },
-    {
-      "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798618175000
     },
     {
       "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
@@ -277,18 +295,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
       "pubDate": 1798609636000
-    },
-    {
-      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-      "pubDate": 1798607077000
-    },
-    {
-      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
-      "pubDate": 1798606201000
     },
     {
       "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
@@ -355,12 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
       "pubDate": 1798545706000
-    },
-    {
-      "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
-      "pubDate": 1798545664000
     }
   ]
 }
