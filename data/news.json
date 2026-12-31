@@ -1,9 +1,33 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798677391680,
+  "generatedAt": 1798701223005,
   "articles": [
     {
-      "title": "US agencies name cryptographic algorithms at risk from AI advances",
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798696800000
+    },
+    {
+      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798693747000
+    },
+    {
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+      "pubDate": 1798691991000
+    },
+    {
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798683245000
+    },
+    {
+      "title": "NSA names cryptographic algorithms at risk from AI advances",
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1798673218000
@@ -25,12 +49,6 @@
       "source": "Bitcoin Magazine",
       "link": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
       "pubDate": 1798669959000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798669194000
     },
     {
       "title": "Trump signs law banning war, death bets on US prediction markets: Report",
@@ -249,12 +267,6 @@
       "pubDate": 1798618175000
     },
     {
-      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798616657000
-    },
-    {
       "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
@@ -277,12 +289,6 @@
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
       "pubDate": 1798606201000
-    },
-    {
-      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798603096000
     },
     {
       "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
@@ -319,12 +325,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
       "pubDate": 1798571763000
-    },
-    {
-      "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
-      "pubDate": 1798571501000
     },
     {
       "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
