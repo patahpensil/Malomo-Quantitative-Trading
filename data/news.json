@@ -1,7 +1,67 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798896488720,
+  "generatedAt": 1798916616610,
   "articles": [
+    {
+      "title": "Anthropic CEO backs new China chip curbs while incoming House speaker calls for pause on advanced AI",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2027/01/02/anthropic-ceo-backs-new-china-chip-curbs-while-incoming-house-speaker-calls-for-pause-on-advanced-ai",
+      "pubDate": 1798916220000
+    },
+    {
+      "title": "AI meets crypto in 2027: Beyond the hype, where is the demand?",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/magazine/ai-crypto-2027-what-works-beyond-hype?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798912800000
+    },
+    {
+      "title": "Ethereum’s push to guard against quantum threats could lock up about $470 million in ether",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2027/01/02/ethereum-s-push-to-guard-against-quantum-threats-could-lock-up-about-usd470-million-in-ether",
+      "pubDate": 1798911947000
+    },
+    {
+      "title": "French crypto holders can cut tax penalties by disclosing wallets despite privacy fears",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2027/01/02/french-crypto-holders-can-cut-tax-penalties-by-disclosing-wallets-despite-privacy-fears",
+      "pubDate": 1798908798000
+    },
+    {
+      "title": "Iran’s largest crypto exchange paused withdrawals as U.S. and Israel launched airstrikes",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2027/01/02/iran-s-largest-crypto-exchange-freezes-withdrawals-just-as-users-may-need-them-most",
+      "pubDate": 1798905883000
+    },
+    {
+      "title": "Post-Quantum Crypto 101: What Every Holder Should Know Heading Into 2027",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385851/post-quantum-crypto-101-what-every-holder-should-know-2027",
+      "pubDate": 1798905664000
+    },
+    {
+      "title": "Is AI Progress Actually Slowing Down? The Year's Biggest Tech Debate, Explained",
+      "source": "Decrypt",
+      "link": "https://decrypt.co/385849/ai-progress-slowing-down-biggest-tech-debate-explained",
+      "pubDate": 1798898463000
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798897980000
+    },
+    {
+      "title": "Oil surges 10% in weekend trading as U.S., Israel attack Iran",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran",
+      "pubDate": 1798897663000
+    },
+    {
+      "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798897080000
+    },
     {
       "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
       "source": "Cointelegraph",
@@ -73,12 +133,6 @@
       "source": "Cointelegraph",
       "link": "<![CDATA[https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
       "pubDate": 1798810383000
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798810263000
     },
     {
       "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
@@ -219,18 +273,6 @@
       "pubDate": 1798669959000
     },
     {
-      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798668687000
-    },
-    {
-      "title": "Fed officials float larger rate hikes as inflation progress stalls",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798667173000
-    },
-    {
       "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
       "source": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
@@ -267,12 +309,6 @@
       "pubDate": 1798650062000
     },
     {
-      "title": "New York says new stablecoin regime meets GENIUS Act standards",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
-      "pubDate": 1798649275000
-    },
-    {
       "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
       "source": "Decrypt",
       "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
@@ -283,18 +319,6 @@
       "source": "Bitcoin Magazine",
       "link": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
       "pubDate": 1798647386000
-    },
-    {
-      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
-      "pubDate": 1798643500000
-    },
-    {
-      "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
-      "pubDate": 1798642853000
     },
     {
       "title": "CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline",
@@ -313,18 +337,6 @@
       "source": "Bitcoin Magazine",
       "link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
       "pubDate": 1798639021000
-    },
-    {
-      "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
-      "pubDate": 1798635661000
-    },
-    {
-      "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
-      "pubDate": 1798631726000
     },
     {
       "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
@@ -349,18 +361,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
       "pubDate": 1798574890000
-    },
-    {
-      "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax",
-      "pubDate": 1798573817000
-    },
-    {
-      "title": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
-      "pubDate": 1798573435000
     }
   ]
 }
