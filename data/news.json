@@ -1,7 +1,19 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798869045673,
+  "generatedAt": 1798896488720,
   "articles": [
+    {
+      "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798879860000
+    },
+    {
+      "title": "China proposes AI law requiring companies to keep systems under control",
+      "source": "Cointelegraph",
+      "link": "<![CDATA[https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+      "pubDate": 1798875060000
+    },
     {
       "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
       "source": "CoinDesk",
@@ -229,18 +241,6 @@
       "source": "Decrypt",
       "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
       "pubDate": 1798664212000
-    },
-    {
-      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798661065000
-    },
-    {
-      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-      "source": "Cointelegraph",
-      "link": "<![CDATA[https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-      "pubDate": 1798659507000
     },
     {
       "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
