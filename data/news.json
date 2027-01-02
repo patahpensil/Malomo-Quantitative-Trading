@@ -1,7 +1,19 @@
 {
   "_note": "Dihasilkan otomatis oleh scripts/fetch-news.js via GitHub Actions. Jangan sunting tangan.",
-  "generatedAt": 1798848014228,
+  "generatedAt": 1798869045673,
   "articles": [
+    {
+      "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+      "pubDate": 1798856708000
+    },
+    {
+      "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+      "pubDate": 1798855011000
+    },
     {
       "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
       "source": "Decrypt",
@@ -321,12 +333,6 @@
       "pubDate": 1798628463000
     },
     {
-      "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
-      "pubDate": 1798625747000
-    },
-    {
       "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
       "source": "Decrypt",
       "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
@@ -355,12 +361,6 @@
       "source": "Bitcoin Magazine",
       "link": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
       "pubDate": 1798573435000
-    },
-    {
-      "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
-      "source": "Decrypt",
-      "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
-      "pubDate": 1798571763000
     }
   ]
 }
